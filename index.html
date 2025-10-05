@@ -1,0 +1,48 @@
+--- FILE: index.html ---
+```html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fatima's Kitchenette</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="logo"><div class="mark">FK</div><div><div style="font-weight:700">Fatima's Kitchenette</div><div class="small">Home-cooked meals</div></div></div>
+      <nav><a href="index.html">Home</a><a href="admin.html">Admin</a></nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div style="flex:1">
+          <div class="card">
+            <h1>Fresh home meals — order now</h1>
+            <p class="small">Menu loads live from the kitchen. Add items to cart and checkout.</p>
+            <div style="margin-top:12px" id="dailyNote" class="small"></div>
+          </div>
+
+          <div class="card" style="margin-top:12px">
+            <h2>Menu</h2>
+            <div id="menuGrid" class="menu-grid"></div>
+          </div>
+        </div>
+
+        <aside style="width:360px">
+          <div class="card">
+            <h3>Your Order</h3>
+            <div id="cartItems"></div>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px"><strong>Total:</strong><div id="total">PKR 0</div></div>
+            <button id="checkoutBtn" class="btn btn-primary" style="width:100%;margin-top:12px">Checkout</button>
+          </div>
+        </aside>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
+```
